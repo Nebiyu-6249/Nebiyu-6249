@@ -2,7 +2,7 @@
 
 **AI developer in the UAE building production agents in Arabic, English, and Amharic. Two are live right now: an AI invoicing assistant for UAE businesses, and a tutor for Ethiopian Grade 12 students preparing for their national exams.**
 
-Currently at [NomaTech AI Solutions](https://nomatech.ai) in Dubai. Co-founder of Yenetta AI. BSc Computer Science, American University of Ras Al Khaimah.
+Currently at [NomaTech AI Solutions](https://nomatech-ai-solutions.ae/) in Dubai. Co-founder of Yenetta AI. BSc Computer Science, American University of Ras Al Khaimah.
 
 ### 🚢 What I ship
 

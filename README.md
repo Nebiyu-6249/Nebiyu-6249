@@ -46,4 +46,4 @@ Remote AI engineering roles at product companies in the UAE and US. Easiest to r
 
 ---
 
-📍 Ras Al Khaimah, UAE  ·  🌐 [Portfolio](https://nebiyu-elias.netlify.app/)  ·  💼 [LinkedIn](https://www.linkedin.com/in/nebiyu-elias95/)  ·  📫 nebaelias95@gmail.com
+📍 Ras Al Khaimah, UAE  ·  🌐 [Portfolio](https://nebiyuelias.tech/)  ·  💼 [LinkedIn](https://www.linkedin.com/in/nebiyu-elias95/)  ·  📫 nebaelias95@gmail.com

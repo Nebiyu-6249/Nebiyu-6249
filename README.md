@@ -1,5 +1,5 @@
 <a href="https://nebiyuelias.tech/">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:05070D,55:0B1E3A,100:00D4FF&text=Nebiyu%20Gemedu&fontColor=E6F1FF&fontSize=52&fontAlignY=38&desc=AI%20engineer%20%C2%B7%20UAE&descAlignY=58&descSize=18" alt="Nebiyu Gemedu" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:05070D,60:0A1A33,100:0E4A63&text=Nebiyu%20Gemedu&fontColor=E6F1FF&fontSize=50&fontAlignY=42&desc=AI%20ENGINEER%20%C2%B7%20UAE&descAlignY=66&descSize=14&descColor=00D4FF" alt="Nebiyu Gemedu" />
 </a>
 
 <p align="center">
@@ -8,9 +8,9 @@
 </p>
 
 <p align="center">
-  <a href="https://nebiyuelias.tech/"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00D4FF" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/nebiyu-elias95/"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge&logo=linkedin&logoColor=00D4FF" alt="LinkedIn" /></a>
-  <a href="mailto:nebaelias95@gmail.com"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge&logo=gmail&logoColor=00D4FF" alt="Email" /></a>
+  <a href="https://nebiyuelias.tech/"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nebiyu-elias95/"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:nebaelias95@gmail.com"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <br/>
@@ -77,8 +77,7 @@ open to     remote ai engineering roles, uae + us
 <br/><br/>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Nebiyu-6249&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=0D1117&title_color=00D4FF&icon_color=00D4FF&text_color=C9D1D9" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Nebiyu-6249&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=21262D" alt="Contribution streak" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Nebiyu-6249&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=21262D" alt="Contribution streak" />
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:00D4FF,45:0B1E3A,100:05070D" alt="" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:05070D,50:00D4FF,100:05070D" alt="" />

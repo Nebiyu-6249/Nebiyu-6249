@@ -1,49 +1,83 @@
-# Nebiyu Gemedu
-
-**AI developer in the UAE building production agents in Arabic, English, and Amharic. Two are live right now: an AI invoicing assistant for UAE businesses, and a tutor for Ethiopian Grade 12 students preparing for their national exams.**
-
-Currently at [NomaTech AI Solutions](https://nomatech-ai-solutions.ae/) in Dubai. Co-founder of Yenetta AI. BSc Computer Science, American University of Ras Al Khaimah.
-
-### 🚢 What I ship
-
-**AiBill.** Multi-tenant WhatsApp assistant that generates VAT-compliant, brand-styled PDF invoices for UAE businesses. In production at NomaTech.
-
-**Yenetta AI (የነታ).** Chat-first AI study companion for Ethiopian high schoolers. Grounded in the Ministry of Education curriculum and past national exams via RAG with citations, so it cites its source or admits it doesn't know. Structured study mode, timed mock exams, SM-2 spaced repetition, and an offline-first Android app for low-connectivity regions. Amharic-native, not Amharic-translated.
-
-**WhatsApp Booking Assistant (UAE).** One WhatsApp number routing bookings across five aggregators (Zenoti, Deliveroo, and more) with a "no empty shelves" fallback cascade. Read-only admin console, source attribution from click-to-chat and QR. Built with Claude Code, hosted in GCC region for data residency.
-
-**KEPT.** Personal spending advisor that gives pre-purchase verdicts and 48-hour holds, then tracks whether you actually regretted the buy. Paper-catalogue aesthetic, not another dashboard.
-
-### 📄 Research
-
-Co-authored *"Cognitive Autonomy in AI Tutoring Predicts Exam Success"* with Dr. Mohammad Alnahhal at AURAK. The findings shaped how Yenetta refuses to over-explain and pushes students to reason first.
-
-### 🛠 Stack I actually ship in
-
-- **Agents and RAG:** LangChain, LangGraph, OpenAI, Claude, pgvector, LangSmith
-- **Backend:** Python, FastAPI, NestJS, PostgreSQL 16, Redis + BullMQ
-- **Web:** Next.js (App Router), React, Tailwind, TypeScript strict
-- **Mobile:** React Native (Expo SDK 53), local SQLite for offline
-- **Infra:** AWS, Netlify, Sentry, UptimeRobot, GCC/EU regions for UAE data residency
-- **Discipline:** cost-controlled AI (cheap-model routing, caching, per-tier quotas), evaluation harnesses, evidence-grounded outputs with citations
-
-### 🌍 Why these markets
-
-Global tools default to English, US pricing, and always-on connectivity. That doesn't fit a shop owner in Sharjah messaging in Arabic, or a Grade 12 student in Adama with two hours of stable internet. Building for those constraints is where the interesting engineering is: multilingual retrieval, aggressive caching, offline sync, cost per interaction that actually works at $2/month.
-
-### 📌 Also on GitHub
-
-RAG chatbot, meeting minute generator, AI brochure generator, product price predictor, forex bot, and CNC machining optimisation with PSO from my AURAK coursework (compiler design in Flex/Bison, HMMs, parallel programming, Held-Karp TSP).
-
-### 💬 Open to
-
-Remote AI engineering roles at product companies in the UAE and US. Easiest to reach on LinkedIn or by email.
+<a href="https://nebiyuelias.tech/">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=200&color=0:05070D,60:0A1A33,100:0E4A63&text=Nebiyu%20Gemedu&fontColor=E6F1FF&fontSize=50&fontAlignY=42&desc=AI%20ENGINEER%20%C2%B7%20UAE&descAlignY=66&descSize=14&descColor=00D4FF" alt="Nebiyu Gemedu" />
+</a>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Nebiyu-6249&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nebiyu-6249&hide_border=true" />
+  I build AI agents that speak Arabic, English and Amharic,<br/>
+  for the people most software forgets.
 </p>
 
----
+<p align="center">
+  <a href="https://nebiyuelias.tech/"><img src="https://img.shields.io/badge/portfolio-0D1117?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/nebiyu-elias95/"><img src="https://img.shields.io/badge/linkedin-0D1117?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:nebaelias95@gmail.com"><img src="https://img.shields.io/badge/email-0D1117?style=for-the-badge" alt="Email" /></a>
+</p>
 
-📍 Ras Al Khaimah, UAE  ·  🌐 [Portfolio](https://nebiyuelias.tech/)  ·  💼 [LinkedIn](https://www.linkedin.com/in/nebiyu-elias95/)  ·  📫 nebaelias95@gmail.com
+<br/>
+
+```text
+$ whoami
+nebiyu gemedu  ·  ai developer @ nomatech ai solutions, dubai
+
+$ cat now.txt
+shipping    aibill, whatsapp invoicing for uae businesses
+building    baseer, a code editor for blind programmers
+studied     bsc computer science, aurak
+open to     remote ai engineering roles, uae + us
+```
+
+<br/>
+
+### Selected work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>AiBill</b><br/>
+      <sub>WhatsApp assistant that turns a chat message into a VAT-compliant, branded PDF invoice. In production at NomaTech.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Nebiyu-6249/baseer">Baseer</a></b><br/>
+      <sub>Screen-reader-first code editor for blind and low-vision developers, with Arabic support.</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Nebiyu-6249/eduforge">EduForge</a></b><br/>
+      <sub>Syllabus in, aligned exams and grading help out. Built for AURAK faculty. <a href="https://eduforge-aurak.vercel.app/">Live</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Nebiyu-6249/spare-room">Spare Room</a></b><br/>
+      <sub>Shows what a stranger's take-home code could reach on your laptop before you run it. <a href="https://spare-room-demo.vercel.app/">Live</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Nebiyu-6249/groundside">Groundside</a></b><br/>
+      <sub>Pays stranded passengers through PayPal the moment their flight is cancelled.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Nebiyu-6249/tayr">Tayr</a></b><br/>
+      <sub>Computer vision that tells drones from birds in video.</sub>
+    </td>
+  </tr>
+</table>
+
+<sub>Research: <i>Cognitive Autonomy in AI Tutoring Predicts Exam Success</i>, with Dr. Mohammad Alnahhal, AURAK.</sub>
+
+<br/><br/>
+
+### Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,ts,nodejs,nestjs,nextjs,react,tailwind,postgres,redis,aws,vercel,git&theme=dark" alt="Stack" />
+</p>
+<sub>LangChain · LangGraph · OpenAI · Claude · pgvector · React Native</sub>
+
+<br/><br/>
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com/?user=Nebiyu-6249&hide_current_streak=true&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=21262D" alt="Contribution streak" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:05070D,50:00D4FF,100:05070D" alt="" />

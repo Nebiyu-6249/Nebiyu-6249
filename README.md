@@ -77,7 +77,7 @@ open to     remote ai engineering roles, uae + us
 <br/><br/>
 
 <p align="center">
-  <img height="170" src="https://streak-stats.demolab.com/?user=Nebiyu-6249&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=21262D" alt="Contribution streak" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Nebiyu-6249&hide_current_streak=true&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF&sideLabels=C9D1D9&currStreakNum=E6F1FF&sideNums=E6F1FF&dates=8B949E&stroke=21262D" alt="Contribution streak" />
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:05070D,50:00D4FF,100:05070D" alt="" />
